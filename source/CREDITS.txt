@@ -1,0 +1,5 @@
+Fox ABC games
+Object pictures: Fluent Emoji by Microsoft, MIT license (github.com/microsoft/fluentui-emoji)
+Voice: generated with Kokoro, Apache 2.0 license (huggingface.co/hexgrad/Kokoro-82M)
+Fonts: Fredoka and Balsamiq Sans, SIL Open Font License 1.1
+Fox, scenes and other pictures: made for this game in Blender

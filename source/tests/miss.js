@@ -1,0 +1,2 @@
+const s=require('fs'),D=require('/root/v2/js/data.js');const V=JSON.parse(s.readFileSync('/root/v2/js/voice.js','utf8').slice(13).trim().replace(/;$/,''));const L=[...D.LINES()];
+s.writeFileSync('/root/v2/lines.json',JSON.stringify(L));console.log(L.length,Object.keys(V).length);console.log('new:',L.filter(l=>!(l.toLowerCase()in V)).join(' | '));const k=new Set(L.map(l=>l.toLowerCase()));console.log('unused:',Object.keys(V).filter(x=>!k.has(x)).join(' | '))

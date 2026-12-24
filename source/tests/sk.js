@@ -1,0 +1,2 @@
+const {start,game,main,SH}=require('./common.js');
+main(async()=>{const {b,p}=await start({w:320,h:568,touch:true});await p.evaluate(()=>{S.all=true});for(const l of[99,50]){await game(p,'seek',l);console.log(await p.evaluate(()=>[stage.clientHeight,stage.getBoundingClientRect().top,innerHeight,szH,Math.max(...$$('#stage button').map(b=>b.getBoundingClientRect().bottom))].join()))}await b.close()});

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fox ABC games</title>
+<meta name="claude:search" content="A set of 52 learning games for small children who cannot read yet, with 100 levels in most games in three difficulties: alphabet, tracing, spelling, counting, adding, snake, a side-scrolling fox runner, racing, maze, jigsaw puzzles, pairs, sorting, cooking, hair salon, doctor, pet fox, coloring, music, three in a row, sokoban, ball sort, word search, clock, shop, animal sudoku, memory, comparing numbers and feelings. Soft 3D cartoon art, spoken English, no ads. Similar to ABC kids apps, preschool game packs, Toca-style pretend play and platformers.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fox ABC">
+<meta name="theme-color" content="#58bdf5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home"><header id="hd"><h1>Fox ABC</h1><div id="stars" class="btn"></div><button id="par" class="btn">For grown-ups</button><img src="a/fox_wave.webp" alt=""></header><div id="secs"></div><footer></footer></main>
+<main id="play" hidden><div id="bar"><button class="rb" id="bk" aria-label="Home"><svg viewBox="0 0 40 40"><path d="M5 21 20 7l15 14" fill="none" stroke="#ff4d5e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 20v14h20V20L20 11z" fill="#ffc62b"/><path d="M16 34v-9h8v9z" fill="#432052"/></svg></button><button class="btn" id="lvb"></button><div id="mid"></div><button class="rb" id="rp" aria-label="Say it again"><svg viewBox="0 0 40 40"><path d="M4 15h8l10-9v28l-10-9H4z" fill="#432052"/><path d="M27 13q6 7 0 14M32 8q10 12 0 24" fill="none" class="w" stroke="#ff7a1f" stroke-width="4" stroke-linecap="round"/><path class="x" d="M27 13 38 27M38 13 27 27" fill="none" stroke="#ff3b5c" stroke-width="5" stroke-linecap="round"/></svg></button></div><div id="stage"></div></main>
+<div id="win" hidden></div><div id="dlg" class="dlg" role="dialog" aria-modal="true" hidden></div>
+<script src="js/voice.js"></script><script src="js/data.js"></script><script src="js/art.js"></script><script src="js/core.js"></script><script src="js/games1.js"></script><script src="js/games2.js"></script><script src="js/games3.js"></script><script src="js/games4.js"></script><script src="js/main.js"></script>
+<script>if('serviceWorker' in navigator&&/^http/.test(location.protocol)){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').then(r=>document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{})})).catch(()=>{});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had||window.NEWV)return;window.NEWV=true;if(!cur&&$('#dlg').hidden){flush();location.reload()}})}</script>
+</body>
+</html>
